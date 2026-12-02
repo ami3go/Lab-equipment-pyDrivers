@@ -27,6 +27,7 @@ all driver repositories.
 | Tektronix DPO4000-family oscilloscopes | [Tektronix_DPO4000_utils](https://github.com/ami3go/Tektronix_DPO4000_utils) | stable |
 | TI TMP116/TMP117/TMP119 temperature sensors (CircuitPython) | [Adafruit_CircuitPython_TMP11X](https://github.com/ami3go/Adafruit_CircuitPython_TMP11X) | stable |
 | DeVaSys USB-I2C/IO adapter | [USB-I2CIO-python](https://github.com/ami3go/USB-I2CIO-python) | stable |
+| Texas Instruments USB2ANY USB interface adapter (HID; I²C/SPI/UART/GPIO) | [Usb2any-python](https://github.com/ami3go/Usb2any-python) | wip |
 | EA Elektro-Automatik PS 9000 T programmable DC power supply | [EA-PS-9000T](https://github.com/ami3go/EA-PS-9000T) | wip |
 | Agilent/Keysight 34970A/34972A data acquisition/switch unit (RS232 + USB-GPIB) | [LOG34970A-RS232-Python](https://github.com/ami3go/LOG34970A-RS232-Python) | wip |
 | Agilent/Keysight 33220A function/arbitrary waveform generator (VISA) | [GEN33220A-USB-Python](https://github.com/ami3go/GEN33220A-USB-Python) | wip |
@@ -90,7 +91,7 @@ document index.
 
 ## Adding a new driver
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the naming convention, expected repo
+See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the naming convention, expected repo
 structure, and how to register a new driver repo in the table above.
 
 ## License
