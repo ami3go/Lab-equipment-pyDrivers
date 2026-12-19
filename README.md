@@ -79,6 +79,15 @@ web UI, a CLI — and contains no device logic of its own. See
 > Adding an adapter or a shared library? Open a PR here to add it to the matching
 > table once its repo exists.
 
+## GUIs
+
+| Application | Underlying driver | Repository | Status |
+|---|---|---|---|
+| DPO4Desk — standalone PySide6 desktop application for Tektronix DPO4000-family oscilloscopes | [Tektronix_DPO4000_utils](https://github.com/ami3go/Tektronix_DPO4000_utils) | [DPO4Desk](https://github.com/ami3go/DPO4Desk) | wip |
+
+> Adding a GUI application? Open a PR here to add it to this table once its
+> repo exists and its driver is indexed above.
+
 ## Driver & AI Guide Standards
 
 [`AI_Guides/`](AI_Guides/README.md) holds the Lab pyDrivers Standard (LPDS): the
